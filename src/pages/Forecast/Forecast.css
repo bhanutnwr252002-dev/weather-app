@@ -1,0 +1,89 @@
+.forecast-wrap{
+  padding:40px;
+  color:white;
+  overflow:hidden; 
+}
+
+.forecast-title{
+  font-size:36px;
+  margin-bottom:25px;
+}
+
+.forecast-scroll{
+  display:flex;
+  gap:35px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  padding-bottom:20px;
+
+  width:100%;
+  max-width:100%;
+}
+
+.forecast-scroll{
+  display:flex;
+  gap:40px;
+  overflow-x:auto;
+  scroll-snap-type:x mandatory;
+  padding-bottom:20px;
+
+  scrollbar-width:none;      
+  -ms-overflow-style:none;   
+}
+
+.forecast-scroll::-webkit-scrollbar{
+  display:none;              
+}
+
+.forecast-scroll::-webkit-scrollbar-thumb{
+  background:rgba(255,255,255,.3);
+  border-radius:10px;
+}
+
+.forecast-card{
+  flex:0 0 auto; 
+  scroll-snap-align:start;
+
+  min-width:320px;   
+  padding:45px;      
+  border-radius:26px;
+
+  background:linear-gradient(45deg,#2f4680,#500ae4);
+  text-align:center;
+
+  box-shadow:0 15px 35px rgba(0,0,0,.25);
+  transition:.3s;
+}
+
+
+.forecast-card:hover{
+  transform:translateY(-8px) scale(1.03);
+  background:linear-gradient(45deg,#3b56a0,#6a2aff);
+}
+
+.forecast-card img{
+  width:130px;
+  margin:20px 0;
+}
+
+.forecast-card h3{
+  margin:0;
+  font-size:26px;
+}
+
+.date{
+  opacity:.75;
+  font-size:16px;
+}
+
+.temp{
+  font-size:44px;
+  font-weight:bold;
+  margin:8px 0;
+}
+
+.cond{
+  font-size:16px;
+  opacity:.9;
+  text-transform:capitalize;
+}

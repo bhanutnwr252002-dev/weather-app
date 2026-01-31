@@ -1,0 +1,50 @@
+.aqi-title{
+  color:white;
+  font-size:40px;
+  font-weight:600;
+}
+
+.aqi-score{
+  text-align:center;
+  margin-bottom:10px;
+}
+
+.aqi-value{
+  font-size:80px; 
+  color:white;
+  line-height:1;
+}
+
+.aqi-label{
+  font-size:26px;
+  margin-top:6px;
+  font-weight:400;
+}
+
+.aqi-grid{
+  display:grid;
+  grid-template-columns:repeat(2,1fr);
+  gap:18px;
+  width:100%;
+  margin-bottom: 2px;
+}
+
+.aqi-item{
+  background:rgba(255,255,255,0.15);
+  padding:18px;
+  border-radius:12px;
+  text-align:center;
+  color:white;
+}
+
+.aqi-item strong{
+  font-size:22px;
+  font-weight:400;
+}
+
+.aqi-item span{
+  display:block;
+  font-size:14px;
+  opacity:0.85;
+  margin-top:4px;
+}

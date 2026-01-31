@@ -1,0 +1,42 @@
+.map-wrap{
+  width:1100px;
+  max-width:95%;
+  margin:auto;
+  position:relative;
+}
+
+.map-center{
+  display:flex;
+  justify-content:center;
+}
+
+.map-center .leaflet-container{
+  width:100%;
+  max-width:1200px;
+  border-radius:18px;
+  overflow:hidden;
+}
+
+.layer-controls{
+  position:absolute;
+  left:-150px;
+  top:120px;
+
+  display:flex;
+  flex-direction:column;
+  gap:14px;
+
+  color:white;
+  font-weight:500;
+}
+
+.layer-controls label{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  cursor:pointer;
+}
+.page-title{
+  margin-top:10px;
+  margin-bottom:15px;
+}
